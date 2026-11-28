@@ -11,7 +11,7 @@ export const Route = createFileRoute("/book-a-call")({
     seo({
       title: "Book a Free Growth Call — LeadBoosterX",
       description:
-        "Book a free 45-minute growth call with Ericson Largo to look at your lead sources, follow-up and the first system worth building.",
+        "Book a free 30-minute growth call with Ericson Largo to look at your lead sources, follow-up and the first system worth building.",
       path: "/book-a-call",
       crumb: "Book a Free Growth Call",
     }),
@@ -54,7 +54,7 @@ function BookACallPage() {
         <Container className="py-10 sm:py-14">
           <h1 className="text-4xl font-bold sm:text-5xl">Book Your Free Growth Call</h1>
           <p className="mt-4 max-w-2xl text-lg">
-            A free 45-minute call to look at how leads come in today, where they're slipping through, and what to fix
+            A free 30-minute call to look at how leads come in today, where they're slipping through, and what to fix
             first. You'll leave with a clear plan — whether or not we work together. Pick a time below.
           </p>
 
