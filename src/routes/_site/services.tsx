@@ -316,7 +316,7 @@ function ServicesPage() {
       <div className="mt-16">
         <CtaBlock
           title="Not sure which option fits?"
-          text="Book a free 30-minute call. We'll look at your GoHighLevel setup and agree on the smallest build, or the right way to work together, to fix the biggest leak."
+          text="Book a free 45-minute call. We'll look at your GoHighLevel setup and agree on the smallest build, or the right way to work together, to fix the biggest leak."
         />
       </div>
     </Container>

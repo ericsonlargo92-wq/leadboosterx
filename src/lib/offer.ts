@@ -2,7 +2,7 @@
 // Positioning (approved 2026-11-24): certified GoHighLevel specialist — one system that Captures, Nurtures and Closes.
 
 export const CTA_LABEL = "Book a Free Growth Call";
-export const CTA_MICROCOPY = "30 minutes. You'll leave with a clear plan — whether or not we work together.";
+export const CTA_MICROCOPY = "45 minutes. You'll leave with a clear plan — whether or not we work together.";
 
 export const CREDENTIAL = "HighLevel Certified Admin";
 

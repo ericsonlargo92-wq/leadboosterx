@@ -60,7 +60,7 @@ export function SidebarContent({ onNavigate }: { onNavigate?: () => void }) {
           {CTA_LABEL}
           <ArrowUpRight className="size-4" aria-hidden="true" />
         </Link>
-        <p className="mt-2 text-center text-xs text-muted-foreground">Free 30-minute call. No obligation.</p>
+        <p className="mt-2 text-center text-xs text-muted-foreground">Free 45-minute call. No obligation.</p>
       </div>
     </div>
   );

@@ -90,6 +90,6 @@ export const HIRE_FAQS = [
   },
   {
     q: "How do I hire you?",
-    a: "Book a free 30-minute call. We'll look at your GoHighLevel setup and what you need, and agree on the right way to work together. You can also reach me through my Upwork, OnlineJobs.ph or LinkedIn profiles.",
+    a: "Book a free 45-minute call. We'll look at your GoHighLevel setup and what you need, and agree on the right way to work together. You can also reach me through my Upwork, OnlineJobs.ph or LinkedIn profiles.",
   },
 ];

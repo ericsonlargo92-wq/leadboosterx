@@ -349,7 +349,7 @@ function HomePage() {
                   Find Out Where Your Leads Are Leaking.
                 </h2>
                 <p className="mt-2">
-                  On a free 30-minute call we'll look at your GoHighLevel setup — or the one you need — find where leads
+                  On a free 45-minute call we'll look at your GoHighLevel setup — or the one you need — find where leads
                   slip through, and decide what to fix first.{" "}
                   <Link to="/services" hash="packages" className={cx("rounded font-semibold text-primary hover:underline", focusRing)}>
                     See the packages

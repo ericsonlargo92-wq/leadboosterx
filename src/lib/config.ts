@@ -24,8 +24,8 @@ export const profileUrls = () => PROFILES.map((p) => p.url).filter(Boolean);
 
 // Cal.com booking page: https://cal.com/<username>/<event-slug>
 export const BOOKING = {
-  calLink: "ericson-largo-zbq89g/30min",
-  durationMinutes: 30,
+  calLink: "ericson-largo-zbq89g/45min",
+  durationMinutes: 45,
 };
 export const bookingUrl = `https://cal.com/${BOOKING.calLink}`;
 
