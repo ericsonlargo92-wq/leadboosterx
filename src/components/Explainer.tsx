@@ -650,7 +650,7 @@ export function Explainer() {
         <div
           className="relative aspect-[4/5] overflow-hidden rounded-3xl bg-background shadow-xl shadow-[oklch(0.2_0.05_260/0.3)] text-[3.5cqw] @xl:aspect-video @xl:text-[1.5cqw]"
           role="img"
-          aria-label="Animated explainer: how LeadBoosterX turns leads into booked calls. A transcript is available below."
+          aria-label="Animated explainer: how LeadBoosterX turns leads into booked calls."
         >
           {/* camera: B-roll and scene move together */}
           <div className="absolute inset-0 origin-center will-change-transform" style={{ transform: `scale(${started && !reduce ? cameraScale(shownT) : 1})` }}>
@@ -773,11 +773,6 @@ export function Explainer() {
           {muted ? <VolumeX className="size-4" aria-hidden="true" /> : <Volume2 className="size-4" aria-hidden="true" />}
         </button>
       </div>
-
-      <details className="mt-3 text-sm">
-        <summary className={cx("w-fit cursor-pointer rounded text-muted-foreground hover:text-foreground", focusRing)}>Read the transcript</summary>
-        <p className="mt-2 leading-relaxed">{CUES.map((c) => c.text).join(" ")}</p>
-      </details>
 
       <audio
         ref={audioRef}
