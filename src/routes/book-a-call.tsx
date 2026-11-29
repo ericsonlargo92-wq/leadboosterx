@@ -1,4 +1,5 @@
 import { Link, createFileRoute } from "@tanstack/react-router";
+import { useEffect } from "react";
 import { ArrowLeft, CheckCircle2, Info } from "lucide-react";
 import { BrandLogo } from "~/components/BrandLogo";
 import { CalEmbed } from "~/components/CalEmbed";
@@ -32,6 +33,14 @@ const GOOD_TO_KNOW = [
 ];
 
 function BookACallPage() {
+  // Open straight on the calendar dates (desktop and phone); a link with its own #anchor keeps its target.
+  useEffect(() => {
+    if (window.location.hash) return;
+    const go = () => document.getElementById("pick-a-time")?.scrollIntoView({ block: "start" });
+    const raf = requestAnimationFrame(() => requestAnimationFrame(go));
+    return () => cancelAnimationFrame(raf);
+  }, []);
+
   return (
     <div className="min-h-dvh">
       <header className="sticky top-0 z-40 border-b border-border bg-background/70 backdrop-blur-xl">
@@ -59,7 +68,7 @@ function BookACallPage() {
           </p>
 
           <div className="mt-10 grid gap-8 lg:grid-cols-12">
-            <aside className="space-y-5 lg:col-span-5">
+            <aside className="order-last space-y-5 lg:order-first lg:col-span-5">
               <div className={cx(card, "p-6")}>
                 <h2 className="text-lg font-semibold">What we'll cover</h2>
                 <ul className="mt-4 space-y-2.5">
@@ -98,7 +107,7 @@ function BookACallPage() {
               </div>
             </aside>
 
-            <div className="lg:col-span-7">
+            <div id="pick-a-time" className="scroll-mt-20 lg:col-span-7">
               <CalEmbed />
             </div>
           </div>
