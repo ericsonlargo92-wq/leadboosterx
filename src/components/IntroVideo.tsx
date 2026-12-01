@@ -4,7 +4,7 @@ import { cx, focusRing } from "~/lib/ui";
 import { raise, type Preload } from "~/lib/warm-video";
 
 export const INTRO_VIDEO = {
-  src: "/projects/ericson-largo-intro-v2.mp4",
+  src: "/projects/ericson-largo-intro-v3.mp4",
   poster: "/projects/ericson-largo-intro-poster-v4.webp",
   duration: "1:07",
   label:

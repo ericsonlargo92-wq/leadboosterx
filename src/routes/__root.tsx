@@ -18,6 +18,9 @@ import { jsonLdScript, organizationJsonLd } from "~/lib/schema";
 import { seo } from "~/lib/seo";
 import { btnPrimary, btnSecondary } from "~/lib/ui";
 import appCss from "~/styles.css?url";
+// The two fonts above the fold, fetched alongside the CSS instead of after it (same hashed files the CSS uses).
+import interFont from "@fontsource-variable/inter/files/inter-latin-wght-normal.woff2?url";
+import poppinsBold from "@fontsource/poppins/files/poppins-latin-700-normal.woff2?url";
 
 export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()({
   head: () => {
@@ -31,6 +34,8 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       meta: [{ charSet: "utf-8" }, { name: "viewport", content: "width=device-width, initial-scale=1" }, { name: "theme-color", content: "#050F22" }, ...base.meta],
       links: [
         { rel: "icon", href: "/favicon.svg", type: "image/svg+xml" },
+        { rel: "preload", href: interFont, as: "font", type: "font/woff2", crossOrigin: "anonymous" },
+        { rel: "preload", href: poppinsBold, as: "font", type: "font/woff2", crossOrigin: "anonymous" },
         { rel: "stylesheet", href: appCss },
       ],
       scripts: [
