@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useRef, useState } from "react";
+import { Link } from "@tanstack/react-router";
 import { Play, Volume2 } from "lucide-react";
 import { cx, focusRing } from "~/lib/ui";
 import { raise, type Preload } from "~/lib/warm-video";
@@ -7,6 +8,9 @@ export const INTRO_VIDEO = {
   src: "/projects/ericson-intro-v5.mp4",
   poster: "/projects/ericson-intro-poster-v6.webp",
   duration: "0:59",
+  /** When the end card's "Book your free call" button is on screen (seconds), and where it sits in the 1920x1080 frame (%). */
+  ctaFrom: 56.2,
+  ctaBox: { left: 32.1, top: 50.6, width: 35.7, height: 10.8 },
   label:
     "Ericson's intro: HighLevel Certified Admin and founder of LeadBoosterX, 10 years in sales and support at US Auto Parts, ASAP Tickets, Intuit and AI for Business, the Capture, Nurture and Close system, and real GoHighLevel builds",
 };
@@ -21,6 +25,7 @@ export function IntroVideo({ className, large = false }: { className?: string; l
   const [preload, setPreload] = useState<Preload>("none");
   const [started, setStarted] = useState(false);
   const [loading, setLoading] = useState(false);
+  const [showCta, setShowCta] = useState(false);
   const warm = useCallback((level: Preload) => setPreload((p) => raise(p, level)), []);
 
   useEffect(() => {
@@ -71,6 +76,8 @@ export function IntroVideo({ className, large = false }: { className?: string; l
           onPlaying={() => setLoading(false)}
           onWaiting={() => started && setLoading(true)}
           onPause={() => setLoading(false)}
+          onTimeUpdate={(e) => setShowCta(e.currentTarget.currentTime >= INTRO_VIDEO.ctaFrom)}
+          onEnded={() => setShowCta(true)}
           className="block aspect-video w-full bg-background object-cover [&:fullscreen]:bg-black"
         />
         {!started && (
@@ -106,6 +113,20 @@ export function IntroVideo({ className, large = false }: { className?: string; l
               Meet Ericson · {INTRO_VIDEO.duration}
             </span>
           </button>
+        )}
+        {started && showCta && (
+          // the button drawn in the video's end card is a real link to the booking calendar
+          <Link
+            to="/book-a-call"
+            aria-label="Book your free call"
+            style={{
+              left: `${INTRO_VIDEO.ctaBox.left}%`,
+              top: `${INTRO_VIDEO.ctaBox.top}%`,
+              width: `${INTRO_VIDEO.ctaBox.width}%`,
+              height: `${INTRO_VIDEO.ctaBox.height}%`,
+            }}
+            className={cx("absolute cursor-pointer rounded-full transition-shadow hover:shadow-[0_0_0_3px_oklch(1_0_0/0.85),0_0_30px_4px_oklch(0.8_0.14_210/0.7)]", focusRing)}
+          />
         )}
         {loading && (
           <span role="status" className="pointer-events-none absolute inset-0 flex items-center justify-center">
