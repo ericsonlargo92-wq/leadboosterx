@@ -4,8 +4,8 @@ import { cx, focusRing } from "~/lib/ui";
 import { raise, type Preload } from "~/lib/warm-video";
 
 export const INTRO_VIDEO = {
-  src: "/projects/ericson-intro-v4.mp4",
-  poster: "/projects/ericson-intro-poster-v5.webp",
+  src: "/projects/ericson-intro-v5.mp4",
+  poster: "/projects/ericson-intro-poster-v6.webp",
   duration: "0:59",
   label:
     "Ericson's intro: HighLevel Certified Admin and founder of LeadBoosterX, 10 years in sales and support at US Auto Parts, ASAP Tickets, Intuit and AI for Business, the Capture, Nurture and Close system, and real GoHighLevel builds",
