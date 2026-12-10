@@ -28,9 +28,9 @@ import { card, cx, focusRing, gradientText } from "~/lib/ui";
 export const Route = createFileRoute("/_site/")({
   head: () =>
     seo({
-      title: "LeadBoosterX — GoHighLevel Systems That Capture, Nurture and Close",
+      title: "Fastest Reply Wins the Customer: GoHighLevel Systems | LeadBoosterX",
       description:
-        "Stop losing leads between the form and the sale. A HighLevel Certified Admin sets up, fixes and runs GoHighLevel: follow-up, reminders, calendars and payments. No long-term contract.",
+        "The fastest reply wins the customer. A HighLevel Certified Admin builds GoHighLevel systems that answer leads in seconds, follow up and send reminders.",
       path: "/",
     }),
   component: HomePage,
