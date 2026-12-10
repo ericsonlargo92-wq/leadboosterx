@@ -1,10 +1,10 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { BarChart3, Check, Globe2, Headphones, PhoneCall, Sparkles, Trophy, type LucideIcon } from "lucide-react";
+import { Check } from "lucide-react";
+import { CareerCards } from "~/components/CareerPath";
 import { Container, CtaBlock, Pill } from "~/components/ui";
-import { Reveal, STAGGER } from "~/components/motion";
 import { seo } from "~/lib/seo";
 import { PERSON, webPageJsonLd } from "~/lib/schema";
-import { card, cx, gradientText } from "~/lib/ui";
+import { gradientText } from "~/lib/ui";
 
 export const Route = createFileRoute("/_site/about")({
   head: () =>
@@ -23,40 +23,14 @@ export const Route = createFileRoute("/_site/about")({
   component: AboutPage,
 });
 
+
 const BRING = [
   "HighLevel Certified Admin",
-  "10+ years in sales, support & revenue roles",
-  "Sales and high-ticket closing",
-  "Lead generation strategy",
-  "Appointment setting",
-  "Meta Ads (Facebook & Instagram)",
   "GoHighLevel CRM, funnels & calendars",
-  "Pipeline design & CRM setup",
+  "Pipelines & follow-up automation",
   "AI chat & voice automation",
-  "Sales process & follow-up optimization",
+  "Sales, appointment setting & closing",
   "Revenue recovery (failed payments & chargebacks)",
-  "Remote collaboration across time zones",
-];
-
-const CAREER: { title: string; text: string; icon: LucideIcon }[] = [
-  { title: "Customer Support", text: "QuickBooks technical support and customer care for US businesses.", icon: Headphones },
-  { title: "Appointment Setting", text: "Discovery calls, qualification, and booked consultations.", icon: PhoneCall },
-  {
-    title: "Sales",
-    text: "Closing QuickBooks deals with business owners and accountants.",
-    icon: Trophy,
-  },
-  {
-    title: "Revenue Operations",
-    text: "Failed-payment recovery, chargebacks, and cancellation alerts for a membership business.",
-    icon: BarChart3,
-  },
-  {
-    title: "Marketing & Automation",
-    text: "Founded LeadBoosterX: GoHighLevel CRMs, funnels, Meta Ads, and AI receptionists.",
-    icon: Sparkles,
-  },
-  { title: "Remote, Global", text: "Based in the Philippines, working with clients worldwide.", icon: Globe2 },
 ];
 
 function AboutPage() {
@@ -82,7 +56,7 @@ function AboutPage() {
           <div className="rounded-2xl border border-soft-border bg-soft p-5">
             <p className="font-mono text-[0.7rem] uppercase tracking-[0.14em] text-primary">Core Philosophy</p>
             <p className="mt-2 text-lg text-foreground">
-              I don't believe businesses need more complicated marketing. <strong className="font-semibold">They need better systems.</strong>
+              Businesses don't need more complicated marketing. <strong className="font-semibold">They need better systems.</strong>
             </p>
           </div>
         </div>
@@ -95,31 +69,18 @@ function AboutPage() {
           </h1>
           <div className="mt-6 space-y-4 text-base leading-relaxed">
             <p className="font-display text-xl font-semibold leading-snug text-foreground">
-              Most businesses don't lose customers because of bad marketing. They lose them in the gaps — the inquiry
-              nobody answered, the follow-up that never happened, the payment that failed and was never chased.
+              Most businesses don't lose customers to bad marketing. They lose them in the gaps: no reply, no follow-up, no-show.
             </p>
             <p>
-              I'm Ericson Largo, founder of LeadBoosterX. I've spent more than ten years in sales, customer support,
-              operations, and revenue roles — including five years supporting and selling QuickBooks for Intuit, where I
-              went from customer support to appointment setting to closing deals with business owners and accountants.
+              I'm Ericson Largo, founder of LeadBoosterX and a HighLevel Certified Admin. In 10+ years of sales and support, including 5
+              at Intuit, I saw deals won or lost on how fast someone called back.
             </p>
-            <p>
-              That's where I saw the gaps up close: deals that were won or lost on how fast someone called back and
-              whether anyone followed up.
-            </p>
-            <p>
-              Today I close those gaps inside GoHighLevel, as a HighLevel Certified Admin: every lead captured in one place,
-              nurtured automatically, and moved to a booked call or a closed sale while you focus on the work. I also handle revenue recovery and
-              financial operations, so I understand what happens after the sale too.
-            </p>
+            <p>Now I close those gaps in GoHighLevel: every lead captured, followed up and moved to a booked call or a closed sale.</p>
           </div>
 
           <div className="mt-6 rounded-xl border border-border bg-surface p-5">
             <p className="font-mono text-xs uppercase tracking-[0.14em] text-accent-foreground">The goal is simple</p>
-            <p className="mt-2 font-mono text-sm text-foreground">
-              Get more of the right people in, respond faster, follow up every time, and turn more conversations into
-              customers.
-            </p>
+            <p className="mt-2 font-mono text-sm text-foreground">Respond faster, follow up every time, and turn more conversations into customers.</p>
           </div>
 
           <h2 className="mt-10 text-2xl font-bold">What I Bring</h2>
@@ -140,24 +101,11 @@ function AboutPage() {
         <h2 id="career-title" className="text-3xl font-bold">
           Career Path
         </h2>
-        <ol className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3 2xl:grid-cols-6">
-          {CAREER.map((c, i) => (
-            <Reveal as="li" delay={i * STAGGER} key={c.title} className={cx(card, "relative p-5")}>
-              <div className="flex items-center justify-between">
-                <span className="inline-flex size-9 items-center justify-center rounded-lg bg-soft text-primary">
-                  <c.icon className="size-4" aria-hidden="true" />
-                </span>
-                <span className="font-mono text-xs text-muted-foreground">{String(i + 1).padStart(2, "0")}</span>
-              </div>
-              <h3 className="mt-4 font-semibold">{c.title}</h3>
-              <p className="mt-1.5 text-sm">{c.text}</p>
-            </Reveal>
-          ))}
-        </ol>
+        <CareerCards className="mt-8" />
       </section>
 
       <div className="mt-20">
-        <CtaBlock title="Ready to Upgrade Your Revenue Systems?" text="Let's build a practical pipeline that converts." />
+        <CtaBlock title="Want a System Like This?" text="Book a free 30-minute call. We'll look at your setup and find the biggest leak." />
       </div>
     </Container>
   );

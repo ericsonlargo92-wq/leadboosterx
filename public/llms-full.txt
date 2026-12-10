@@ -2,7 +2,7 @@
 
 Website: https://www.leadboosterx.com
 Owner: Ericson Largo, founder of LeadBoosterX, HighLevel Certified Admin
-Last updated: 2026-11-24
+Last updated: 2026-12-11
 
 ## What LeadBoosterX does
 
@@ -33,14 +33,14 @@ Everything is built in the client's own GoHighLevel account, so the client keeps
 
 Pricing depends on the setup and is scoped on a free call.
 
-### Single-Stage Build
+### Fix One Stage
 Fix the stage that's leaking most. For businesses already on GoHighLevel with one weak spot.
 - Audit of the current GoHighLevel setup
 - Rebuild of one stage: Capture, Nurture or Close
 - Repair of broken workflows and triggers in that stage
 - Every path in that stage tested before launch
 
-### Complete Capture → Nurture → Close System (recommended)
+### Complete System: Capture → Nurture → Close (recommended)
 All three stages, built and connected. For businesses that want GoHighLevel working end to end — new to GHL or rebuilding.
 - Capture: funnels, forms, chat widget and missed-call text-back
 - Nurture: pipelines, SMS and email sequences, reminders
@@ -61,7 +61,7 @@ Businesses and agencies hire Ericson Largo, a HighLevel Certified Admin based in
 
 - Part-Time GoHighLevel VA: ongoing monthly support, month-to-month (workflow and automation upkeep; new funnels, forms and campaigns; pipeline and reporting tune-ups; plain-English monthly report).
 - Dedicated GoHighLevel VA: a dedicated GoHighLevel admin for one business or agency (day-to-day account management; builds inside agency client accounts — workflows, funnels, pipelines and snapshots; documented hand-offs).
-- Project-Based GoHighLevel Freelancer: one-time builds, fixes and migrations (the Complete Capture → Nurture → Close System, a fix of the stage that's leaking most, contacts and pipelines moved from another CRM, or a single funnel, pipeline or follow-up automation).
+- Project-Based GoHighLevel Freelancer: one-time builds, fixes and migrations (the Complete System, a fix of the stage that's leaking most, contacts and pipelines moved from another CRM, or a single funnel, pipeline or follow-up automation).
 
 Skills: funnels and websites (including AI Studio), forms and surveys, workflows and automations, pipelines and opportunities, SMS and email follow-up, calendars and booking, no-show recovery, payment links and failed-payment recovery, review requests, missed-call text-back and chat widget, CRM migration to GoHighLevel, agency client accounts and snapshots, AI chat and voice assistants.
 
@@ -88,7 +88,7 @@ Q: What kinds of businesses do you work with?
 A: Any business that runs on GoHighLevel — or is moving to it: service businesses, coaches and online programs, home services, and agencies that need a builder for client accounts. If you sell through calls, consultations or estimates, the system fits well.
 
 Q: What do you actually do?
-A: I build and run GoHighLevel as one connected system. Capture: funnels, forms, chat and missed-call text-back. Nurture: pipelines, SMS and email follow-up, and reminders. Close: calendars, no-show recovery, payment links and review requests. There are three packages: the Complete Capture → Nurture → Close System, a Single-Stage Build, and monthly GoHighLevel Management.
+A: I build and run GoHighLevel as one connected system. Capture: funnels, forms, chat and missed-call text-back. Nurture: pipelines, SMS and email follow-up, and reminders. Close: calendars, no-show recovery, payment links and review requests. There are three packages: Complete System (all three stages), Fix One Stage, and Monthly Management.
 
 Q: Do I need my own GoHighLevel account?
 A: Yes. Everything is built in your own account, so you own it and keep it. If you don't have one yet, we'll set it up together at the start.
@@ -97,7 +97,7 @@ Q: Can you move my contacts from another CRM?
 A: Yes. Contacts, tags and pipeline stages can be imported from your current CRM or a spreadsheet as part of the build.
 
 Q: Can you fix my existing GoHighLevel account?
-A: Yes. That's what the Single-Stage Build is for: I audit your setup, then rebuild the stage that's leaking most — Capture, Nurture or Close.
+A: Yes. That's what the Fix One Stage package is for: I audit your setup, then rebuild the stage that's leaking most: Capture, Nurture or Close.
 
 Q: Do you work with agencies?
 A: Yes. I build inside agency client accounts — workflows, funnels, pipelines and snapshots — and hand them back documented.
@@ -124,7 +124,7 @@ Q: Do you take one-off projects?
 A: Yes. I take one-time builds — like a funnel, a pipeline, or a follow-up automation — as well as ongoing monthly GoHighLevel management.
 
 Q: How do we get started?
-A: Book a free strategy call. We'll look at how leads come in today, where they're slipping through, and what to build first. You'll leave with a clear next step, whether or not we work together.
+A: Book a free 30-minute growth call. We'll look at how leads come in today, where they're slipping through, and what to build first. You'll leave with a clear next step, whether or not we work together.
 
 ## Contact
 

@@ -1,28 +1,28 @@
 import { Link, createFileRoute } from "@tanstack/react-router";
+import type { CSSProperties } from "react";
 import {
   ArrowRight,
   ArrowRightLeft,
   BellRing,
-  ChevronDown,
   Building2,
   Check,
+  ChevronDown,
   ClipboardList,
-  Inbox,
-  MessageSquareOff,
   Rocket,
   ShieldCheck,
   TrendingUp,
-  UserX,
   Wrench,
   type LucideIcon,
 } from "lucide-react";
+import { CareerCards } from "~/components/CareerPath";
+import { FxCard } from "~/components/FxCard";
 import { IntroVideo } from "~/components/IntroVideo";
 import { Reveal, STAGGER } from "~/components/motion";
 import { AmbientGlow, BookCallButton, Container, Pill } from "~/components/ui";
-import { GUARANTEE, RESULTS, STAGES, TRUST } from "~/lib/offer";
 import { FAQS, HOME_FAQ_QUESTIONS } from "~/lib/faqs";
+import { GUARANTEE, RESULTS, TRUST } from "~/lib/offer";
+import { PROJECTS } from "~/lib/projects";
 import { seo } from "~/lib/seo";
-import { STAGE_ICONS } from "~/lib/stage-icons";
 import { card, cx, focusRing, gradientText } from "~/lib/ui";
 
 export const Route = createFileRoute("/_site/")({
@@ -30,33 +30,44 @@ export const Route = createFileRoute("/_site/")({
     seo({
       title: "LeadBoosterX — GoHighLevel Systems That Capture, Nurture and Close",
       description:
-        "HighLevel Certified Admin who sets up, fixes and runs GoHighLevel: funnels, follow-up automation, calendars and payments. No long-term contract.",
+        "Stop losing leads between the form and the sale. A HighLevel Certified Admin sets up, fixes and runs GoHighLevel: follow-up, reminders, calendars and payments. No long-term contract.",
       path: "/",
     }),
   component: HomePage,
 });
 
-
 const HOME_FAQS = HOME_FAQ_QUESTIONS.map((q) => FAQS.find((f) => f.q === q)!);
 
-const LEAKS: { stage: string; title: string; text: string; icon: LucideIcon }[] = [
+/** What Ericson brings, shown in the About me section. */
+const BRING = [
+  "HighLevel Certified Admin",
+  "GoHighLevel CRM, funnels & calendars",
+  "Pipelines & follow-up automation",
+  "AI chat & voice automation",
+  "Sales, appointment setting & closing",
+  "Revenue recovery (failed payments & chargebacks)",
+];
+
+/** Proof: the live system first, then two demo builds. Each links to the Projects page. */
+const PROOF: { slug: string; tag: string; live?: boolean; image: string; text: string }[] = [
   {
-    stage: "Capture",
-    title: "Leads scattered everywhere",
-    text: "Leads come in from forms, calls, messages and ads — and land in different inboxes. Some are never seen.",
-    icon: Inbox,
+    slug: "payment-recovery",
+    tag: "Live system",
+    live: true,
+    image: "/projects/payment-recovery-live.webp",
+    text: "Running for a membership business: a failed payment opens a pipeline, alerts the team and tracks every call to recovered or cancelled.",
   },
   {
-    stage: "Nurture",
-    title: "Follow-up that never happens",
-    text: "Most leads don't book on the first message. Without automatic follow-up, warm leads go cold.",
-    icon: MessageSquareOff,
+    slug: "freight-quote-capture",
+    tag: "Demo build",
+    image: "/projects/northline-freight-poster.webp",
+    text: "All three stages for a freight broker: quote form, automatic follow-up until a call is booked, then won or lost.",
   },
   {
-    stage: "Close",
-    title: "Booked, then forgotten",
-    text: "They booked, then forgot. No reminder, no follow-up, no payment link — no sale.",
-    icon: UserX,
+    slug: "upholstery-quote-site",
+    tag: "Demo build",
+    image: "/projects/ridgeway-upholstery-poster.webp",
+    text: "A quote form in the hero, then an email, a text and a consultation invite that move each job to won or lost.",
   },
 ];
 
@@ -85,7 +96,7 @@ const STEPS: { days: string; title: string; text: string; icon: LucideIcon }[] =
   {
     days: "Step 1",
     title: "Audit & plan",
-    text: "We map how leads come in, how they're followed up and how deals close today — and what to build first.",
+    text: "We map how leads come in, how they're followed up and how deals close today, and what to build first.",
     icon: ClipboardList,
   },
   {
@@ -108,23 +119,37 @@ const STEPS: { days: string; title: string; text: string; icon: LucideIcon }[] =
   },
 ];
 
+/** CSS custom property for the checklist stagger. */
+const idx = (i: number) => ({ "--i": i }) as CSSProperties;
+
 function HomePage() {
   return (
     <>
-      {/* Hero */}
+      {/* Hero: the promise and the button first, the intro video beside it */}
       <section className="theme-dark relative isolate overflow-hidden bg-background">
         <AmbientGlow grid horizon />
-        <Container className="pb-14 pt-8 sm:pt-12 lg:pb-16">
-          {/* The intro video is the hero; the heading stays for search engines and screen readers. */}
-          <h1 className="sr-only">
-            GoHighLevel Systems That Capture, Nurture and Close. I set up, fix and run GoHighLevel so every lead is
-            captured, followed up automatically, and moved to a booked call or a closed sale. No long-term contract.
-          </h1>
-          <Reveal>
-            <IntroVideo large />
-          </Reveal>
+        <Container className="pb-14 pt-10 sm:pt-14 lg:pb-16">
+          <div className="grid items-center gap-10 xl:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)] xl:gap-12">
+            <Reveal>
+              <Pill>GoHighLevel · Capture → Nurture → Close</Pill>
+              <h1 className="mt-5 text-4xl font-bold leading-[1.08] sm:text-5xl">
+                The Fastest Reply Wins the Customer. <span className={cx(gradientText, "block")}>I Make Sure It's Yours.</span>
+              </h1>
+              <p className="mt-5 max-w-xl text-lg">
+                I build GoHighLevel systems that answer every lead in seconds, follow up automatically, and remind them before the call, so
+                you win the deals you're already paying for.
+              </p>
+              <div className="mt-7 flex flex-col items-start gap-3">
+                <BookCallButton className="sheen glow" />
+                <p className="text-sm text-muted-foreground">Free 30-minute call. We'll find your biggest leak and what to fix first.</p>
+              </div>
+            </Reveal>
+            <Reveal delay={0.15}>
+              <IntroVideo expandOnPlay />
+            </Reveal>
+          </div>
 
-          <ul className="mt-10 grid gap-3 border-t border-border pt-6 sm:grid-cols-3" aria-label="Background">
+          <ul className="mt-12 grid gap-3 border-t border-border pt-6 sm:grid-cols-3" aria-label="Background">
             {TRUST.map((t, i) => (
               <Reveal as="li" delay={0.2 + i * STAGGER} key={t} className="flex items-start gap-2 text-sm text-foreground">
                 <ShieldCheck className="mt-0.5 size-4 shrink-0 text-success" aria-hidden="true" />
@@ -135,78 +160,124 @@ function HomePage() {
         </Container>
       </section>
 
-      {/* The system */}
-      <section id="system" className="scroll-mt-20 border-t border-border" aria-labelledby="system-title">
-        <Container className="py-16 lg:py-20">
-          <Pill>The system</Pill>
-          <h2 id="system-title" className="mt-5 text-3xl font-bold sm:text-4xl">
-            One System: <span className={gradientText}>Capture → Nurture → Close</span>
+      {/* Career path: companies worked with */}
+      <section className="border-b border-border" aria-labelledby="career-title">
+        <Container className="py-14 lg:py-16">
+          <Pill>Career</Pill>
+          <h2 id="career-title" className="mt-5 max-w-3xl text-3xl font-bold sm:text-4xl">
+            Companies <span className={gradientText}>I've Worked With</span>
           </h2>
-          <p className="mt-4 max-w-2xl text-lg">Three stages, built and connected inside GoHighLevel. Each one hands the lead to the next.</p>
-          <ol className="mt-8 grid gap-4 lg:grid-cols-3">
-            {STAGES.map((st, i) => {
-              const Icon = STAGE_ICONS[st.id];
-              return (
-                <Reveal as="li" delay={i * STAGGER} key={st.id} className="relative flex">
-                  <article id={st.id} className={cx(card, "flex flex-1 flex-col p-6 sm:p-7")}>
-                    <div className="flex items-center justify-between">
-                      <span className="inline-flex size-11 items-center justify-center rounded-xl bg-soft text-primary">
-                        <Icon className="size-5" aria-hidden="true" />
-                      </span>
-                      <span className="font-mono text-xs text-muted-foreground">{String(i + 1).padStart(2, "0")}</span>
-                    </div>
-                    <h3 className="mt-5 text-2xl font-bold">{st.name}</h3>
-                    <p className="mt-1 font-medium text-foreground">{st.promise}</p>
-                    <p className="mt-5 font-mono text-[0.7rem] uppercase tracking-[0.14em] text-muted-foreground">What I build in GoHighLevel</p>
-                    <ul className="mt-3 space-y-2">
-                      {st.builds.map((b) => (
-                        <li key={b} className="flex items-start gap-2 text-sm text-foreground">
-                          <Check className="mt-0.5 size-4 shrink-0 text-success" aria-hidden="true" />
-                          {b}
-                        </li>
-                      ))}
-                    </ul>
-                  </article>
-                  {i < STAGES.length - 1 && (
-                    <span
-                      aria-hidden="true"
-                      className="absolute -right-[0.95rem] top-1/2 z-10 hidden size-7 -translate-y-1/2 items-center justify-center rounded-full border border-soft-border bg-background text-primary lg:inline-flex"
-                    >
-                      <ArrowRight className="size-3.5" />
-                    </span>
-                  )}
-                </Reveal>
-              );
-            })}
-          </ol>
+          <p className="mt-4 max-w-2xl text-lg">
+            10+ years in sales, support and revenue work at these companies taught me where leads slip away. Now I build the fix in
+            GoHighLevel.
+          </p>
+          <CareerCards className="mt-10" />
         </Container>
       </section>
 
-      {/* Problem */}
-      <section className="border-t border-border bg-surface/60" aria-labelledby="leaks-title">
+      {/* Proof */}
+      <section className="border-t border-border bg-surface/60" aria-labelledby="proof-title">
         <Container className="py-16 lg:py-20">
-          <Pill>The real problem</Pill>
-          <h2 id="leaks-title" className="mt-5 text-3xl font-bold sm:text-4xl">
-            Get More Booked Calls{" "}— <span className={gradientText}>Not Just More Leads.</span>
+          <Pill>See it built</Pill>
+          <h2 id="proof-title" className="mt-5 text-3xl font-bold sm:text-4xl">
+            Real GoHighLevel Builds You Can Look Inside
           </h2>
-          <p className="mt-4 max-w-2xl text-lg">Most leads aren't lost to bad marketing. They leak at one of three stages:</p>
-          <ol className="mt-8 grid gap-4 md:grid-cols-3">
-            {LEAKS.map((l, i) => (
-              <Reveal as="li" delay={i * STAGGER} key={l.title} className={cx(card, "p-6")}>
-                <div className="flex items-center justify-between">
-                  <span className="inline-flex size-10 items-center justify-center rounded-xl bg-destructive/10 text-destructive">
-                    <l.icon className="size-5" aria-hidden="true" />
-                  </span>
-                  <span className="font-mono text-xs uppercase tracking-[0.14em] text-muted-foreground">{l.stage}</span>
-                </div>
-                <h3 className="mt-4 text-lg font-semibold">{l.title}</h3>
-                <p className="mt-2 text-sm leading-relaxed">{l.text}</p>
-              </Reveal>
-            ))}
-          </ol>
-          <blockquote className="mt-10 max-w-3xl border-l-[3px] border-primary pl-5 font-display text-xl font-semibold text-foreground sm:text-2xl">
-            Getting leads is only half the job. The system behind them decides whether you get paid.
-          </blockquote>
+          <p className="mt-4 max-w-2xl text-lg">One system running for a client today, and demo builds that show the whole journey from form to sale.</p>
+          <ul className="mt-10 grid gap-6 md:grid-cols-2">
+            {PROOF.map((pr, i) => {
+              const p = PROJECTS.find((x) => x.slug === pr.slug);
+              if (!p) return null;
+              return (
+                <Reveal as="li" delay={i * 0.12} key={pr.slug} className={cx("reveal-pop", pr.live && "md:col-span-2")}>
+                  <FxCard tilt={pr.live ? 3 : 5} className={cx("flex flex-col overflow-hidden", pr.live && "lg:flex-row")}>
+                    <div
+                      className={cx(
+                        "relative aspect-video shrink-0 overflow-hidden border-b border-border bg-soft",
+                        pr.live && "lg:w-3/5 lg:border-b-0 lg:border-r",
+                      )}
+                    >
+                      <img src={pr.image} alt="" loading="lazy" className="size-full object-cover object-top" />
+                      {pr.live && (
+                        <span className="absolute left-4 top-4 inline-flex items-center gap-1.5 rounded-full bg-success px-3 py-1.5 text-sm font-semibold text-white shadow">
+                          <span className="size-2 rounded-full bg-white motion-safe:animate-pulse" aria-hidden="true" />
+                          {pr.tag}
+                        </span>
+                      )}
+                    </div>
+                    <div className="fx-lift flex flex-1 flex-col justify-center p-7 sm:p-8">
+                      <h3 className="text-xl font-bold sm:text-2xl">{p.title}</h3>
+                      <p className="mt-3 text-base leading-relaxed">{pr.text}</p>
+                    </div>
+                  </FxCard>
+                </Reveal>
+              );
+            })}
+          </ul>
+          <Link
+            to="/projects"
+            className={cx("mt-8 inline-flex items-center gap-1.5 rounded text-sm font-semibold text-primary hover:underline", focusRing)}
+          >
+            See every build, with videos and workflows
+            <ArrowRight className="size-4" aria-hidden="true" />
+          </Link>
+        </Container>
+      </section>
+
+      {/* About me */}
+      <section aria-labelledby="about-title">
+        <Container className="py-16 lg:py-20">
+          <div className="grid items-center gap-10 lg:grid-cols-[minmax(0,0.8fr)_minmax(0,1.2fr)] lg:gap-14">
+            <Reveal className="reveal-pop">
+              <figure className="relative mx-auto max-w-md overflow-hidden rounded-3xl border border-border shadow-2xl shadow-[oklch(0.25_0.12_255/0.25)]">
+                <img
+                  src="/images/ericson.webp"
+                  alt="Portrait of Ericson Largo"
+                  width={800}
+                  height={1000}
+                  loading="lazy"
+                  className="aspect-[4/5] w-full object-cover"
+                />
+                <div aria-hidden="true" className="absolute inset-x-0 bottom-0 h-1/2 bg-gradient-to-t from-black/70 to-transparent" />
+                <figcaption className="absolute inset-x-4 bottom-4 rounded-xl border border-white/15 bg-black/35 px-4 py-3 text-white backdrop-blur-md">
+                  <span className="block font-display text-lg font-semibold">Ericson Largo</span>
+                  <span className="block text-sm text-white/80">Founder, LeadBoosterX · HighLevel Certified Admin</span>
+                </figcaption>
+              </figure>
+            </Reveal>
+            <Reveal delay={0.12}>
+              <Pill>About me</Pill>
+              <h2 id="about-title" className="mt-5 text-3xl font-bold sm:text-4xl">
+                Hi, I'm Ericson. <span className={gradientText}>I Fix the Gaps Where Leads Slip Away.</span>
+              </h2>
+              <div className="mt-6 space-y-4 text-base leading-relaxed">
+                <p className="font-display text-xl font-semibold leading-snug text-foreground">
+                  Most businesses don't lose customers to bad marketing. They lose them in the gaps: no reply, no follow-up, no-show.
+                </p>
+                <p>
+                  In 10+ years of sales and support, including 5 at Intuit, I saw deals won or lost on how fast someone called back. Now,
+                  as founder of LeadBoosterX and a HighLevel Certified Admin, I close those gaps in GoHighLevel: every lead captured,
+                  followed up and moved to a booked call or a closed sale.
+                </p>
+              </div>
+              <ul className="mt-6 grid gap-x-6 gap-y-3 sm:grid-cols-2">
+                {BRING.map((b, i) => (
+                  <li key={b} style={idx(i)} className="fx-item flex items-start gap-2.5 text-sm text-foreground">
+                    <span className="mt-0.5 inline-flex size-5 shrink-0 items-center justify-center rounded-full bg-success/12 text-success">
+                      <Check className="size-3.5" aria-hidden="true" />
+                    </span>
+                    {b}
+                  </li>
+                ))}
+              </ul>
+              <Link
+                to="/about"
+                className={cx("mt-8 inline-flex items-center gap-1.5 rounded text-sm font-semibold text-primary hover:underline", focusRing)}
+              >
+                More about me
+                <ArrowRight className="size-4" aria-hidden="true" />
+              </Link>
+            </Reveal>
+          </div>
         </Container>
       </section>
 
@@ -217,29 +288,26 @@ function HomePage() {
           <h2 id="paths-title" className="mt-5 text-3xl font-bold sm:text-4xl">
             Wherever You Are With GoHighLevel
           </h2>
-          <div className="mt-8 grid gap-5 lg:grid-cols-3">
+          <div className="mt-10 grid gap-5 lg:grid-cols-3">
             {PATHS.map((p, i) => (
-              <Reveal key={p.id} delay={i * STAGGER} className="flex">
-              <article id={p.id} className={cx(card, "flex flex-1 flex-col p-6 sm:p-8")}>
-                <div className="flex items-center gap-3">
-                  <span className="inline-flex size-11 items-center justify-center rounded-xl bg-soft text-primary">
-                    <p.icon className="size-5" aria-hidden="true" />
-                  </span>
-                  <h3 className="font-display text-lg font-bold text-foreground">{p.audience}</h3>
-                </div>
-                <p className="mt-5 text-base leading-relaxed text-foreground">{p.text}</p>
-                <div className="mt-auto pt-6">
-                  <Link
-                    to="/book-a-call"
-                    className={cx("inline-flex items-center gap-1.5 rounded text-sm font-semibold text-primary hover:underline", focusRing)}
-                  >
-                    Map out my system
-                    <ArrowRight className="size-4" aria-hidden="true" />
-                  </Link>
-                </div>
-              </article>
+              <Reveal key={p.id} delay={i * 0.12} className="reveal-pop">
+                <FxCard tilt={6} className="p-6 sm:p-8">
+                  <article id={p.id}>
+                    <div className="flex items-center gap-3">
+                      <span className="fx-icon inline-flex size-11 items-center justify-center rounded-xl bg-soft text-primary">
+                        <p.icon className="size-5" aria-hidden="true" />
+                      </span>
+                      <h3 className="font-display text-lg font-bold text-foreground">{p.audience}</h3>
+                    </div>
+                    <p className="fx-lift mt-5 text-base leading-relaxed text-foreground">{p.text}</p>
+                  </article>
+                </FxCard>
               </Reveal>
             ))}
+          </div>
+          <div className="mt-10 flex flex-col items-center gap-2 text-center">
+            <BookCallButton className="sheen glow" />
+            <p className="text-sm text-muted-foreground">Not sure which fits? We'll work it out on the call.</p>
           </div>
         </Container>
       </section>
@@ -272,19 +340,19 @@ function HomePage() {
           <h2 id="how-title" className="mt-5 text-3xl font-bold sm:text-4xl">
             From Audit to Launch
           </h2>
-          <ol className="mt-8 grid gap-4 sm:grid-cols-2 xl:grid-cols-4">
+          <ol className="mt-10 grid gap-4 sm:grid-cols-2 xl:grid-cols-4">
             {STEPS.map((s, i) => (
-              <Reveal as="li" delay={i * STAGGER} key={s.title} className={cx(card, "group relative overflow-hidden p-6")}>
-                <span className="inline-flex size-10 items-center justify-center rounded-xl bg-soft text-primary">
-                  <s.icon className="size-5" aria-hidden="true" />
-                </span>
-                <p className="mt-4 font-mono text-xs uppercase tracking-[0.14em] text-accent-foreground">{s.days}</p>
-                <h3 className="mt-1 text-lg font-semibold">{s.title}</h3>
-                <p className="mt-2 text-sm leading-relaxed">{s.text}</p>
-                <span
-                  aria-hidden="true"
-                  className="motion-beam absolute inset-x-0 bottom-0 h-0.5 origin-left scale-x-0 bg-gradient-to-r from-primary to-accent transition-transform duration-500 group-hover:scale-x-100"
-                />
+              <Reveal as="li" delay={i * 0.1} key={s.title} className="reveal-pop">
+                <FxCard tilt={6} className="p-6">
+                  <span className="fx-icon inline-flex size-10 items-center justify-center rounded-xl bg-soft text-primary">
+                    <s.icon className="size-5" aria-hidden="true" />
+                  </span>
+                  <div className="fx-lift">
+                    <p className="mt-4 font-mono text-xs uppercase tracking-[0.14em] text-accent-foreground">{s.days}</p>
+                    <h3 className="mt-1 text-lg font-semibold">{s.title}</h3>
+                    <p className="mt-2 text-sm leading-relaxed">{s.text}</p>
+                  </div>
+                </FxCard>
               </Reveal>
             ))}
           </ol>
@@ -302,13 +370,13 @@ function HomePage() {
         </Container>
       </section>
 
-      {/* Quick answers (a few of the FAQs, so the main questions are answered on the homepage too) */}
+      {/* Quick answers: the questions that stop people from booking, first */}
       <section id="faq" className="scroll-mt-20" aria-labelledby="faq-title">
         <Container className="py-16 lg:py-20">
           <div className="mx-auto max-w-3xl">
             <Pill>Quick answers</Pill>
             <h2 id="faq-title" className="mt-5 text-3xl font-bold sm:text-4xl">
-              GoHighLevel Questions, Answered
+              Before You Book
             </h2>
             <div className="mt-8 divide-y divide-border overflow-hidden rounded-2xl border border-border bg-surface">
               {HOME_FAQS.map((f, i) => (
@@ -340,7 +408,7 @@ function HomePage() {
 
       {/* Final CTA */}
       <section aria-labelledby="final-cta-title">
-        <Container className="py-16 lg:py-20">
+        <Container className="pb-16 lg:pb-20">
           <div className="theme-dark relative isolate overflow-hidden rounded-3xl bg-background p-8 sm:p-12">
             <AmbientGlow />
             <div className="flex flex-col gap-6 md:flex-row md:items-center md:justify-between">
@@ -349,15 +417,11 @@ function HomePage() {
                   Find Out Where Your Leads Are Leaking.
                 </h2>
                 <p className="mt-2">
-                  On a free 30-minute call we'll look at your GoHighLevel setup — or the one you need — find where leads
-                  slip through, and decide what to fix first.{" "}
-                  <Link to="/services" hash="packages" className={cx("rounded font-semibold text-primary hover:underline", focusRing)}>
-                    See the packages
-                  </Link>
-                  .
+                  On a free 30-minute call we'll look at your GoHighLevel setup, or the one you need, find where leads slip through, and
+                  decide what to fix first.
                 </p>
               </div>
-              <BookCallButton className="shrink-0" />
+              <BookCallButton className="sheen glow shrink-0" />
             </div>
           </div>
         </Container>

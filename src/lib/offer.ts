@@ -27,8 +27,8 @@ export const GUARANTEE = {
 /** Only real, checkable claims. */
 export const TRUST = [
   CREDENTIAL,
-  "Live GoHighLevel systems running for a membership business",
-  "5 years at Intuit, from customer support to closing deals",
+  "10+ years in sales and support, 5 at Intuit",
+  "Built in your own account. You keep everything.",
 ];
 
 /** The three stages of the system, built inside GoHighLevel. */
@@ -48,7 +48,7 @@ export const STAGES = [
   {
     id: "nurture",
     name: "Nurture",
-    promise: "Every lead gets followed up — automatically.",
+    promise: "Every lead gets followed up automatically.",
     builds: [
       "Pipelines with clear stages",
       "SMS and email follow-up sequences",
@@ -86,7 +86,7 @@ export type Package = {
 /** Order matters: the recommended package sits in the middle column. */
 export const PACKAGES: Package[] = [
   {
-    name: "Single-Stage Build",
+    name: "Fix One Stage",
     tagline: "Fix the stage that's leaking most.",
     who: "For businesses already on GoHighLevel with one weak spot.",
     includes: [
@@ -97,7 +97,7 @@ export const PACKAGES: Package[] = [
     ],
   },
   {
-    name: "Complete Capture → Nurture → Close System",
+    name: "Complete System",
     tagline: "All three stages, built and connected.",
     who: "For businesses that want GoHighLevel working end to end — new to GHL or rebuilding.",
     includes: [
@@ -110,7 +110,7 @@ export const PACKAGES: Package[] = [
     recommended: true,
   },
   {
-    name: "GoHighLevel Management",
+    name: "Monthly Management",
     tagline: "Keep it running and keep it improving.",
     who: "Ongoing support after your system is live.",
     includes: [

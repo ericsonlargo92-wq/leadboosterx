@@ -6,7 +6,7 @@ export const FAQS: { q: string; a: string }[] = [
   },
   {
     q: "What do you actually do?",
-    a: "I build and run GoHighLevel as one connected system. Capture: funnels, forms, chat and missed-call text-back. Nurture: pipelines, SMS and email follow-up, and reminders. Close: calendars, no-show recovery, payment links and review requests. There are three packages: the Complete Capture → Nurture → Close System, a Single-Stage Build, and monthly GoHighLevel Management.",
+    a: "I build and run GoHighLevel as one connected system. Capture: funnels, forms, chat and missed-call text-back. Nurture: pipelines, SMS and email follow-up, and reminders. Close: calendars, no-show recovery, payment links and review requests. There are three packages: Complete System (all three stages), Fix One Stage, and Monthly Management.",
   },
   {
     q: "Do I need my own GoHighLevel account?",
@@ -18,7 +18,7 @@ export const FAQS: { q: string; a: string }[] = [
   },
   {
     q: "Can you fix my existing GoHighLevel account?",
-    a: "Yes. That's what the Single-Stage Build is for: I audit your setup, then rebuild the stage that's leaking most — Capture, Nurture or Close.",
+    a: "Yes. That's what the Fix One Stage package is for: I audit your setup, then rebuild the stage that's leaking most: Capture, Nurture or Close.",
   },
   {
     q: "Do you work with agencies?",
@@ -26,7 +26,7 @@ export const FAQS: { q: string; a: string }[] = [
   },
   {
     q: "What does it cost?",
-    a: "It depends on your setup — how many offers you run, whether you already have ads and a CRM, and which package fits. I'll scope it on the free call and send a clear quote before any work starts.",
+    a: "It depends on your setup: how many offers you run, whether you already have ads and a CRM, and which package fits. I'll scope it on the free call and send a clear quote before any work starts.",
   },
   {
     q: "What do I need to provide?",
@@ -54,15 +54,15 @@ export const FAQS: { q: string; a: string }[] = [
   },
   {
     q: "How do we get started?",
-    a: "Book a free strategy call. We'll look at how leads come in today, where they're slipping through, and what to build first. You'll leave with a clear next step, whether or not we work together.",
+    a: "Book a free 30-minute growth call. We'll look at how leads come in today, where they're slipping through, and what to build first. You'll leave with a clear next step, whether or not we work together.",
   },
 ];
 
 /** The questions repeated on the homepage, in this order. */
 export const HOME_FAQ_QUESTIONS = [
-  "What do you actually do?",
-  "Do I need my own GoHighLevel account?",
-  "Can you fix my existing GoHighLevel account?",
   "What does it cost?",
   "Do I need to sign a long-term contract?",
+  "Can you fix my existing GoHighLevel account?",
+  "Do I need my own GoHighLevel account?",
+  "How do we get started?",
 ];

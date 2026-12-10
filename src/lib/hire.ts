@@ -34,7 +34,7 @@ export const WORK_TYPES = [
     tagline: "One-time builds, fixes and migrations.",
     who: "For a defined job with a clear finish line.",
     items: [
-      "The Complete Capture → Nurture → Close System",
+      "The Complete System: Capture → Nurture → Close",
       "A fix of the stage that's leaking most",
       "Contacts and pipelines moved from another CRM",
       "A single funnel, pipeline or follow-up automation",
