@@ -373,35 +373,36 @@ function HomePage() {
       {/* Quick answers: the questions that stop people from booking, first */}
       <section id="faq" className="scroll-mt-20" aria-labelledby="faq-title">
         <Container className="py-16 lg:py-20">
-          <div className="mx-auto max-w-3xl">
-            <Pill>Quick answers</Pill>
-            <h2 id="faq-title" className="mt-5 text-3xl font-bold sm:text-4xl">
-              Before You Book
-            </h2>
-            <div className="mt-8 divide-y divide-border overflow-hidden rounded-2xl border border-border bg-surface">
+          <div className="grid gap-8 xl:grid-cols-[1fr_1.6fr] xl:gap-14">
+            <div className="xl:sticky xl:top-24 xl:self-start">
+              <Pill>Quick answers</Pill>
+              <h2 id="faq-title" className="mt-5 text-3xl font-bold sm:text-4xl">
+                Before You Book
+              </h2>
+              <Link
+                to="/contact"
+                className={cx("mt-5 inline-flex items-center gap-1.5 rounded text-sm font-semibold text-primary hover:underline", focusRing)}
+              >
+                See all {FAQS.length} questions
+                <ArrowRight className="size-4" aria-hidden="true" />
+              </Link>
+            </div>
+            <div className="divide-y divide-border border-y border-border">
               {HOME_FAQS.map((f, i) => (
                 <details key={f.q} open={i === 0} className="group">
                   <summary
                     className={cx(
-                      "flex cursor-pointer items-center justify-between gap-4 px-5 py-4 font-display font-semibold text-foreground hover:bg-hover sm:px-6",
+                      "flex cursor-pointer list-none items-center justify-between gap-6 rounded py-5 font-display font-semibold text-foreground [&::-webkit-details-marker]:hidden",
                       focusRing,
-                      "focus-visible:ring-inset focus-visible:ring-offset-0",
                     )}
                   >
-                    <h3 className="text-base font-semibold">{f.q}</h3>
-                    <ChevronDown className="size-5 shrink-0 text-muted-foreground transition-transform group-open:rotate-180" aria-hidden="true" />
+                    <h3 className="text-lg font-semibold">{f.q}</h3>
+                    <ChevronDown className="size-5 shrink-0 text-muted-foreground transition-transform duration-300 group-open:rotate-180" aria-hidden="true" />
                   </summary>
-                  <p className="px-5 pb-5 text-sm leading-relaxed sm:px-6">{f.a}</p>
+                  <p className="max-w-2xl pb-6 leading-relaxed">{f.a}</p>
                 </details>
               ))}
             </div>
-            <Link
-              to="/contact"
-              className={cx("mt-5 inline-flex items-center gap-1.5 rounded text-sm font-semibold text-primary hover:underline", focusRing)}
-            >
-              See all {FAQS.length} questions
-              <ArrowRight className="size-4" aria-hidden="true" />
-            </Link>
           </div>
         </Container>
       </section>
