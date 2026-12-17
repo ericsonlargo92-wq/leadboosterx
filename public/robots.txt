@@ -17,5 +17,5 @@ User-agent: Bingbot
 User-agent: CCBot
 Allow: /
 
-# Plain-text summary for AI assistants: https://www.leadboosterx.com/llms.txt
-Sitemap: https://www.leadboosterx.com/sitemap.xml
+# Plain-text summary for AI assistants: https://leadboosterx.vercel.app/llms.txt
+Sitemap: https://leadboosterx.vercel.app/sitemap.xml

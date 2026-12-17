@@ -10,21 +10,21 @@ Key facts:
 - Credential: HighLevel Certified Admin (HighLevel Admin Certification from HighLevel University, issued November 24, 2026, valid until November 24, 2027). Verify: https://my-certificates.com/certificates/6b049e3a2158ad74e4984482
 - Background: 10+ years in sales, support and revenue roles, including 5 years at Intuit, from customer support to closing deals.
 - Pricing: scoped on a free 30-minute call; no public prices. Builds are one-time projects; monthly management is month-to-month.
-- Hire as a freelancer or virtual assistant (VA): Ericson can be hired as a part-time GoHighLevel VA (ongoing, month-to-month), a dedicated GoHighLevel VA for a business or agency, or a project-based GoHighLevel freelancer. Details: https://www.leadboosterx.com/services#hire
+- Hire as a freelancer or virtual assistant (VA): Ericson can be hired as a part-time GoHighLevel VA (ongoing, month-to-month), a dedicated GoHighLevel VA for a business or agency, or a project-based GoHighLevel freelancer. Details: https://leadboosterx.vercel.app/services#hire
 - Profiles: Upwork https://www.upwork.com/freelancers/~0145fc27a242ae2a93 · OnlineJobs.ph https://v2.onlinejobs.ph/jobseekers/info/3507197 · LinkedIn https://www.linkedin.com/in/ericsonlargo
-- Contact: book a free call at https://www.leadboosterx.com/book-a-call or email ericsonlargo92@gmail.com.
+- Contact: book a free call at https://leadboosterx.vercel.app/book-a-call or email ericsonlargo92@gmail.com.
 
 ## Pages
 
-- [Home](https://www.leadboosterx.com/): the Capture → Nurture → Close system, where GoHighLevel setups leak, who it is for, and how a build runs (audit, build, test, manage).
-- [Services](https://www.leadboosterx.com/services): three GoHighLevel packages (Fix One Stage, Complete System, Monthly Management), why work with Ericson, career history and FAQs.
-- [Projects](https://www.leadboosterx.com/projects): demo systems for a freight broker, an upholstery shop and a tree service (websites plus the real Nurture and Close workflows built in GoHighLevel), and a live payment recovery pipeline (client details redacted).
-- [Certification](https://www.leadboosterx.com/certification): the HighLevel Admin Certification and a link to verify it.
-- [About](https://www.leadboosterx.com/about): Ericson Largo's background and approach.
-- [FAQs & Contact](https://www.leadboosterx.com/contact): 14 answers about GoHighLevel builds, migrations, fixes, management and pricing, plus a contact form.
-- [Book a Free Growth Call](https://www.leadboosterx.com/book-a-call): a free 30-minute call to find where leads are slipping through and what to build first.
+- [Home](https://leadboosterx.vercel.app/): the Capture → Nurture → Close system, where GoHighLevel setups leak, who it is for, and how a build runs (audit, build, test, manage).
+- [Services](https://leadboosterx.vercel.app/services): three GoHighLevel packages (Fix One Stage, Complete System, Monthly Management), why work with Ericson, career history and FAQs.
+- [Projects](https://leadboosterx.vercel.app/projects): demo systems for a freight broker, an upholstery shop and a tree service (websites plus the real Nurture and Close workflows built in GoHighLevel), and a live payment recovery pipeline (client details redacted).
+- [Certification](https://leadboosterx.vercel.app/certification): the HighLevel Admin Certification and a link to verify it.
+- [About](https://leadboosterx.vercel.app/about): Ericson Largo's background and approach.
+- [FAQs & Contact](https://leadboosterx.vercel.app/contact): 14 answers about GoHighLevel builds, migrations, fixes, management and pricing, plus a contact form.
+- [Book a Free Growth Call](https://leadboosterx.vercel.app/book-a-call): a free 30-minute call to find where leads are slipping through and what to build first.
 
 ## Optional
 
-- [Full text for AI assistants](https://www.leadboosterx.com/llms-full.txt): packages, projects and every FAQ answer in plain text.
-- [Privacy Policy](https://www.leadboosterx.com/privacy)
+- [Full text for AI assistants](https://leadboosterx.vercel.app/llms-full.txt): packages, projects and every FAQ answer in plain text.
+- [Privacy Policy](https://leadboosterx.vercel.app/privacy)

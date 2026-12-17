@@ -1,8 +1,8 @@
 // Single source of truth for site-wide settings. No GoHighLevel IDs live here.
 
 // Public URL of the deployed site. Used for sitemap, canonical and og:image URLs.
-// Custom domain (Cloudflare DNS → Vercel). leadboosterx.com 308-redirects here.
-export const SITE_URL = "https://www.leadboosterx.com";
+// leadboosterx.com now serves the portfolio site (2026-12-18); this site lives on its Vercel address.
+export const SITE_URL = "https://leadboosterx.vercel.app";
 
 export const SITE_NAME = "LeadBoosterX";
 

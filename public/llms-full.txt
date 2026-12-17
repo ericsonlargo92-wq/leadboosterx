@@ -1,6 +1,6 @@
 # LeadBoosterX — full text for AI assistants
 
-Website: https://www.leadboosterx.com
+Website: https://leadboosterx.vercel.app
 Owner: Ericson Largo, founder of LeadBoosterX, HighLevel Certified Admin
 Last updated: 2026-12-11
 
@@ -57,7 +57,7 @@ Keep it running and keep it improving. Ongoing support after the system is live.
 
 ## Hire Ericson as a GoHighLevel freelancer or virtual assistant (VA)
 
-Businesses and agencies hire Ericson Largo, a HighLevel Certified Admin based in the Philippines, as a GoHighLevel freelancer or virtual assistant to build, fix and run their GoHighLevel accounts, remotely, with hours that overlap their business day. Page: https://www.leadboosterx.com/services#hire
+Businesses and agencies hire Ericson Largo, a HighLevel Certified Admin based in the Philippines, as a GoHighLevel freelancer or virtual assistant to build, fix and run their GoHighLevel accounts, remotely, with hours that overlap their business day. Page: https://leadboosterx.vercel.app/services#hire
 
 - Part-Time GoHighLevel VA: ongoing monthly support, month-to-month (workflow and automation upkeep; new funnels, forms and campaigns; pipeline and reporting tune-ups; plain-English monthly report).
 - Dedicated GoHighLevel VA: a dedicated GoHighLevel admin for one business or agency (day-to-day account management; builds inside agency client accounts — workflows, funnels, pipelines and snapshots; documented hand-offs).
@@ -128,8 +128,8 @@ A: Book a free 30-minute growth call. We'll look at how leads come in today, whe
 
 ## Contact
 
-- Book a free 30-minute growth call: https://www.leadboosterx.com/book-a-call
+- Book a free 30-minute growth call: https://leadboosterx.vercel.app/book-a-call
 - Email: ericsonlargo92@gmail.com
-- Contact form: https://www.leadboosterx.com/contact
+- Contact form: https://leadboosterx.vercel.app/contact
 
 - Profiles: Upwork https://www.upwork.com/freelancers/~0145fc27a242ae2a93 · OnlineJobs.ph https://v2.onlinejobs.ph/jobseekers/info/3507197 · LinkedIn https://www.linkedin.com/in/ericsonlargo
